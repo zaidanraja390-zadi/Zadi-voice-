@@ -1,0 +1,6 @@
+{
+  "name": "ZADI VOICE",
+  "description": "Advanced AI voice assistant and native Android phone controller by ZADI HUB with English, Hindi, and Urdu command support, Accessibility navigation, media controls, custom voice shortcuts, and privacy-first local execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

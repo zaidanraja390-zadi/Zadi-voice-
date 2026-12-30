@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZADI VOICE</string>
+    <string name="brand_name">ZADI HUB</string>
+    <string name="assistant_tagline">Personal AI Voice Controller</string>
+    <string name="accessibility_service_label">ZADI VOICE Navigation Controller</string>
+    <string name="accessibility_service_description">Executes your explicit voice commands to scroll, swipe, go back, go home, open recents, tap visible labeled buttons, read aloud visible screen text, or lock your phone. Never monitors passwords, OTP codes, banking screens, or transmits screen content without your approval. You can disable this at any time.</string>
+    <string name="device_admin_label">ZADI VOICE Screen Lock</string>
+    <string name="device_admin_description">Allows ZADI VOICE to lock your screen immediately when you say "Lock my phone". No data wipe or other admin policies are used.</string>
+    <string name="listening_notification_channel_name">Voice Assistant Listening</string>
+    <string name="listening_notification_channel_desc">Shows when ZADI VOICE microphone listening is active in the foreground.</string>
+    <string name="listening_notification_title">ZADI VOICE is listening</string>
+    <string name="listening_notification_text">Say a command or "Stop Zadi" to turn off the microphone.</string>
+    <string name="listening_notification_stop">Stop</string>
+    <string name="action_home">Home</string>
+    <string name="action_history">History</string>
+    <string name="action_shortcuts">Shortcuts</string>
+    <string name="action_permissions">Permissions</string>
+    <string name="action_settings">Settings</string>
+    <string name="status_idle">Ready</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_processing">Processing</string>
+    <string name="status_speaking">Speaking</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="cd_mic_orb">Activate voice assistant microphone</string>
+    <string name="cd_stop_listening">Stop listening immediately</string>
+    <string name="cd_zadi_logo">ZADI VOICE emblem</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="wake_response">Yes, how can I help you?</string>
+    <string name="emergency_stop_response">Zadi listening stopped.</string>
+</resources>
